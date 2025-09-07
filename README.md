@@ -36,8 +36,10 @@ The project uses **SQLite3** as the database and includes migrations via **Flask
    ```bash
    git clone https://github.com/abhishek-kumar612/Python-help-desk-system.git
    cd Python-help-desk-system
+   flask db init
+   flask db migrate -m "Initial migration."
+   flask db upgrade
    pip install -r requirements.txt
    python run.py
-   
 By default, the app runs at:
 👉 http://localhost:5000
